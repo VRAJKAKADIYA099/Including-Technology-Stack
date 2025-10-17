@@ -1,0 +1,7 @@
+this is practice code of node .js
+this is my new  file
+this is my code file
+my name is vraj
+here my hobby
+-driving
+-writing
